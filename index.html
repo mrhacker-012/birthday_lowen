@@ -28,9 +28,7 @@
   padding:0;
 }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   min-height:100vh;
@@ -84,54 +82,17 @@ body::before {
   animation:floatBirthday 6s ease-in-out infinite;
 }
 
-.birthday-item:nth-child(1) {
-  top:7%;
-  left:2%;
-}
-
-.birthday-item:nth-child(2) {
-  top:18%;
-  right:3%;
-  animation-delay:1s;
-}
-
-.birthday-item:nth-child(3) {
-  top:42%;
-  left:1%;
-  animation-delay:2s;
-}
-
-.birthday-item:nth-child(4) {
-  top:62%;
-  right:2%;
-  animation-delay:1.5s;
-}
-
-.birthday-item:nth-child(5) {
-  bottom:10%;
-  left:6%;
-  animation-delay:2.5s;
-}
-
-.birthday-item:nth-child(6) {
-  bottom:15%;
-  right:7%;
-  animation-delay:.5s;
-}
-
-.birthday-item:nth-child(7) {
-  top:75%;
-  left:43%;
-  animation-delay:3s;
-}
+.birthday-item:nth-child(1) {top:7%;left:2%}
+.birthday-item:nth-child(2) {top:18%;right:3%;animation-delay:1s}
+.birthday-item:nth-child(3) {top:42%;left:1%;animation-delay:2s}
+.birthday-item:nth-child(4) {top:62%;right:2%;animation-delay:1.5s}
+.birthday-item:nth-child(5) {bottom:10%;left:6%;animation-delay:2.5s}
+.birthday-item:nth-child(6) {bottom:15%;right:7%;animation-delay:.5s}
+.birthday-item:nth-child(7) {top:75%;left:43%;animation-delay:3s}
 
 @keyframes floatBirthday {
-  0%,100% {
-    transform:translateY(0) rotate(-5deg);
-  }
-  50% {
-    transform:translateY(-18px) rotate(5deg);
-  }
+  0%,100% {transform:translateY(0) rotate(-5deg)}
+  50% {transform:translateY(-18px) rotate(5deg)}
 }
 
 /* INTRO */
@@ -144,8 +105,7 @@ body::before {
   align-items:center;
   justify-content:center;
   padding:18px;
-  background:
-    radial-gradient(circle at 50% 35%,#286eb5,#071b43 70%);
+  background:radial-gradient(circle at 50% 35%,#286eb5,#071b43 70%);
   transition:opacity 1s,visibility 1s;
 }
 
@@ -224,8 +184,38 @@ body::before {
   transition:.3s;
 }
 
-.open-envelope:hover {
-  transform:translateY(-3px);
+.open-envelope:hover {transform:translateY(-3px)}
+
+/* PERSONNALISATION INVITÉ */
+
+.guest-personal {
+  color:var(--light-blue);
+  font-size:12px;
+  line-height:1.7;
+  letter-spacing:1px;
+  margin:12px 0;
+}
+
+.guest-personal strong {
+  display:block;
+  color:var(--gold);
+  font-family:'Cinzel',serif;
+  font-size:clamp(18px,5vw,23px);
+  font-weight:700;
+  letter-spacing:1px;
+  margin-top:5px;
+  overflow-wrap:anywhere;
+}
+
+#guestIntroName {
+  display:block;
+  color:var(--gold);
+  font-family:'Cinzel',serif;
+  font-size:clamp(17px,5vw,22px);
+  font-weight:700;
+  margin-top:10px;
+  letter-spacing:1px;
+  overflow-wrap:anywhere;
 }
 
 /* APPLICATION */
@@ -273,9 +263,7 @@ body::before {
   animation:pageIn .65s ease;
 }
 
-.page.active {
-  display:block;
-}
+.page.active {display:block}
 
 @keyframes pageIn {
   from {opacity:0;transform:translateY(15px)}
@@ -288,8 +276,7 @@ body::before {
   border:1px solid #e8c87380;
   border-radius:25px;
   padding:28px 21px;
-  background:
-    linear-gradient(145deg,#164a83ed,#071b3bf5);
+  background:linear-gradient(145deg,#164a83ed,#071b3bf5);
   backdrop-filter:blur(12px);
   box-shadow:0 15px 40px #0006;
   text-align:center;
@@ -395,9 +382,7 @@ body::before {
   background:#ffffff12;
 }
 
-.dress-code span {
-  color:var(--light-blue);
-}
+.dress-code span {color:var(--light-blue)}
 
 .signature {
   font-family:'Great Vibes',cursive;
@@ -435,9 +420,7 @@ body::before {
   padding:0 0 24px 15px;
 }
 
-.event:last-child {
-  padding-bottom:0;
-}
+.event:last-child {padding-bottom:0}
 
 .event::before {
   content:"";
@@ -522,9 +505,7 @@ body::before {
   transition:.3s;
 }
 
-.action-button:hover {
-  transform:translateY(-2px);
-}
+.action-button:hover {transform:translateY(-2px)}
 
 .secondary-button {
   background:transparent;
@@ -544,9 +525,7 @@ body::before {
   text-align:left;
 }
 
-.notice strong {
-  color:var(--gold);
-}
+.notice strong {color:var(--gold)}
 
 /* NAVIGATION */
 
@@ -598,9 +577,7 @@ body::before {
   box-shadow:0 0 20px #e8c87345;
 }
 
-#musicButton.playing {
-  animation:musicPulse 1.5s infinite;
-}
+#musicButton.playing {animation:musicPulse 1.5s infinite}
 
 @keyframes musicPulse {
   50% {
@@ -684,15 +661,23 @@ body::before {
     <div class="intro-toys">🧸 🎂 🎈</div>
     <p class="intro-small">Une invitation spéciale</p>
     <h1>LOWEN</h1>
+
+    <div class="guest-personal">
+      INVITATION PERSONNELLE POUR
+      <strong id="guestIntroName">Cher invité(e)</strong>
+    </div>
+
     <p>
       Vous êtes cordialement invité(e) à célébrer
       un moment exceptionnel.
       <br>
       Une journée remplie de joie, de jeux et de surprises !
     </p>
+
     <button class="open-envelope" id="openInvitation">
       ✉ OUVRIR MON INVITATION
     </button>
+
     <p style="margin-top:18px;color:#e8c873;font-size:12px">
       SAMEDI 13 FÉVRIER 2027
     </p>
@@ -713,6 +698,11 @@ body::before {
   <div class="panel">
 
     <div class="eyebrow">Vous êtes cordialement invité(e)</div>
+
+    <div class="guest-personal">
+      CETTE INVITATION EST RÉSERVÉE À
+      <strong id="guestNameDisplay">Cher invité(e)</strong>
+    </div>
 
     <div class="hero-toys">
       <span>🧸</span>
@@ -972,8 +962,28 @@ body::before {
 /* PARAMÈTRES INVITÉ */
 
 const params = new URLSearchParams(window.location.search);
-const guestName = params.get("n") || "";
-const cleanGuestName = guestName.replace(/_/g," ");
+
+const rawGuestName =
+  params.get("n") ||
+  params.get("invite") ||
+  params.get("guest") ||
+  "";
+
+const cleanGuestName = rawGuestName
+  .trim()
+  .replace(/_/g," ")
+  .replace(/\+/g," ")
+  .replace(/\s+/g," ");
+
+const displayGuestName = cleanGuestName || "Cher invité(e)";
+
+/* AFFICHAGE DU NOM */
+
+document.getElementById("guestIntroName").textContent =
+  displayGuestName;
+
+document.getElementById("guestNameDisplay").textContent =
+  displayGuestName;
 
 /* OUVERTURE DE L'INVITATION */
 
@@ -994,7 +1004,6 @@ function openEnvelope() {
   },300);
 
   launchConfetti();
-
   startMusic();
 }
 
@@ -1176,7 +1185,7 @@ function launchConfetti() {
 
 /* WHATSAPP */
 
-const whatsappNumber = "33605627115";
+const whatsappNumber = "33758018308";
 
 const senderName = cleanGuestName || "[Votre nom]";
 
